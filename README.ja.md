@@ -29,7 +29,7 @@ X Corp. とは関係がなく、承認や支援も受けていない個人の拡
 
 ## 開発
 
-TypeScript で書いている。`npm run build` が型を確かめてから esbuild で束ね（圧縮しない）、`dist/` に拡張の完成品を作る。Node.js 24 以上が必要。
+TypeScript で書いている。`npm run build` が型を確かめてから esbuild で束ね（圧縮しない）、`dist/` に拡張の完成品を作る。Node.js 26 以上が必要。
 
 ```sh
 npm install
