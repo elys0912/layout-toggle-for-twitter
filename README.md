@@ -31,7 +31,7 @@ No data is collected or transmitted. Settings and the items it found on x.com st
 
 ## Development
 
-Written in TypeScript. `npm run build` type-checks the sources and bundles them with esbuild (not minified) into `dist/`, which is the complete add-on. Requires Node.js 24 or later.
+Written in TypeScript. `npm run build` type-checks the sources and bundles them with esbuild (not minified) into `dist/`, which is the complete add-on. Requires Node.js 26 or later.
 
 ```sh
 npm install
